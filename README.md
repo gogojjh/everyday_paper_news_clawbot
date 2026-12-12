@@ -8,6 +8,7 @@
 
 | 日期 | 报告链接 | 论文数量 |
 |------|----------|----------|
+| 2026-12-12 | [arxiv_daily_report_2026-12-12.md](./arxiv_daily_report_2026-12-12.md) | 20 篇 |
 | 2026-12-11 | [arxiv_daily_report_2026-12-11.md](./arxiv_daily_report_2026-12-11.md) | 20 篇 |
 | 2026-12-10 | [arxiv_daily_report_2026-12-10.md](./arxiv_daily_report_2026-12-10.md) | 20 篇 |
 | 2026-12-09 | [arxiv_daily_report_2026-12-09.md](./arxiv_daily_report_2026-12-09.md) | 20 篇 |
@@ -332,4 +333,4 @@
 
 ---
 
-*最后更新：2026-12-11*
+*最后更新：2026-12-12*
